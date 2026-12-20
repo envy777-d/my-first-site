@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#07090f">
-<title>envy777-d — веб-разработка</title>
+<title>envy777 — личное портфолио</title>
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--mint:#65f5d2;--line:#ffffff24}
@@ -60,21 +60,80 @@ figure{width:min(92%,430px);margin:auto}
 footer{font-size:10px;letter-spacing:.5px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--mint:#40f6ff;--pink:#ff52d9}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:radial-gradient(ellipse at 78% 18%,#29104b66,transparent 40%),#070813}
+.page{max-width:1420px}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+.logo{font:bold italic 23px Arial;letter-spacing:-1px}
+.links{display:flex;gap:clamp(18px,4vw,56px)}
+main{padding:20px 0 44px;grid-template-columns:52% 48%}
+.label{letter-spacing:2.5px}
+h1{font:italic 1000 clamp(76px,10.4vw,148px)/1 Arial;letter-spacing:-.075em;margin:12px 0 24px;transform:translateX(-.03em)}
+h1 span{color:var(--mint);text-shadow:3px 3px #9537ed,0 0 38px #00eaff44}
+p{color:#b6b7cf;font-size:clamp(17px,1.45vw,21px)}
+nav a,button{border-radius:9px}
+nav a:first-child{box-shadow:0 0 26px #28faff26}
+nav a:first-child:hover{background:#a4ffff}
+figure{isolation:isolate}
+figure:before{content:"";position:absolute;inset:-12%;background:linear-gradient(#a693ff24 1px,transparent 1px),linear-gradient(90deg,#a693ff24 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(#000 30%,transparent 70%);pointer-events:none}
+canvas{background:radial-gradient(ellipse,#46218a55,transparent 64%);width:142%;height:142%;top:-21%;left:-21%}
+.controls{bottom:-18px}
+.panel{position:relative;margin:24px 0 50px}
+h2{font-size:clamp(28px,3vw,42px);letter-spacing:-.045em;margin:0 0 26px}
+h2:before{content:'//';font:bold .75em monospace;color:var(--mint);margin-right:14px}
+.cards{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);align-items:start}
+details{--accent:var(--mint);border:1px solid #ffffff21;border-radius:16px;background:radial-gradient(ellipse at 0 0,color-mix(in srgb,var(--accent) 12%,transparent),transparent 75%),#10111f;transition:.25s}
+details:nth-child(2){--accent:#ba86ff}
+details:nth-child(3){--accent:var(--pink)}
+details:hover,details[open]{border-color:var(--accent);transform:translateY(-4px)}
+summary{list-style:none;cursor:pointer;padding:clamp(16px,2vw,30px);position:relative;font-weight:bold;font-size:clamp(17px,1.68vw,24px);letter-spacing:-.04em}
+summary::-webkit-details-marker{display:none}
+summary svg{display:block;color:var(--accent);filter:drop-shadow(0 0 9px color-mix(in srgb,var(--accent) 40%,transparent));width:42px;height:42px;margin-bottom:30px}
+summary:after{content:'+';position:absolute;right:22px;top:20px;color:var(--accent);font:24px monospace}
+details[open] summary:after{content:'−'}
+details p{padding:0 clamp(16px,2vw,30px) 26px;font-size:16px}
+.game{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:4%;border:1px solid #ad77ff55;border-radius:22px;background:radial-gradient(circle at 80% 50%,#7619ea35,transparent 40%),#101020}
+.game h2{margin:12px 0}
+.stats{display:flex;gap:clamp(16px,4vw,60px);margin-top:24px;color:#bbb9d6;font:14px monospace}
+.stats b{display:block;font-size:32px;color:white;margin-top:4px}
+#hit{width:clamp(168px,17vw,224px);aspect-ratio:1;height:auto;flex:none;border-radius:50%;margin:12px 7%;background:radial-gradient(circle at 50% 100%,#8126d4,#28164d 74%);border:3px solid var(--pink);box-shadow:0 0 0 8px #100c21,0 0 0 9px #995cff,0 0 55px #9026ff88,inset 0 0 30px #ff34cf66;font:bold 20px monospace;flex-direction:column;touch-action:manipulation;user-select:none;transition:transform .08s}
+#hit svg{width:42px;height:42px;color:var(--mint);fill:currentColor;filter:drop-shadow(0 0 12px #00edff88)}
+#hit:active{transform:scale(.93)}
+#result{font-size:15px;margin-top:14px;color:var(--mint)}
+@media(max-width:760px){
+main,.cards{grid-template-columns:100%}
+main{padding:48px 0 8px}
+h1{font-size:20vw}
+.logo{font-size:18px;gap:6px}
+.logo svg{width:24px}
+.top{font-size:14px}
+figure{width:min(86%,400px)}
+figure{margin-bottom:24px}
+.controls{bottom:-34px}
+.panel{margin:44px 0 12px}
+summary{display:flex;align-items:center;gap:14px;font-size:18px}
+summary svg{width:28px;height:28px;margin:0}
+summary:after{top:16px;right:14px}
+.game{flex-direction:column;text-align:center;padding:30px 12px 36px;margin-bottom:40px}
+.stats{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="page">
 <header>
-<div class="logo"><svg viewBox="0 0 34 30" aria-hidden="true"><path fill="currentColor" stroke="none" d="M9 2H34L30 8H5ZM5 12H26L22 18H1ZM4 22H25L21 28H0Z"/></svg>envy777-d</div>
-<a class="top" href="https://github.com/envy777-d/my-first-site">Код сайта <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<div class="logo"><svg viewBox="0 0 34 30" aria-hidden="true"><path fill="currentColor" stroke="none" d="M9 2H34L30 8H5ZM5 12H26L22 18H1ZM4 22H25L21 28H0Z"/></svg>envy777</div>
+<div class="links"><a class="top" href="#interests">Интересы</a><a class="top" href="#clicker">Кликер</a></div>
 </header>
 <main>
 <section class="intro">
-<div class="label">Веб-разработка</div>
-<h1>envy777-d<span>.</span></h1>
-<p>Привет! Это мой первый сайт. Здесь я экспериментирую с кодом, цветом и движением.</p>
-<nav aria-label="Ссылки на GitHub">
-<a href="https://github.com/envy777-d?tab=repositories">Мои проекты <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+<div class="label">Личное портфолио</div>
+<h1>envy<span>777</span></h1>
+<p>Привет! Я пишу код, играю и создаю цифровую графику. Попробуй поменять фигуру или побить свой рекорд в кликере.</p>
+<nav aria-label="Связаться со мной">
+<a href="https://t.me/qwertggl"><svg viewBox="0 0 24 24"><path d="M2 11 22 3l-4 18-8-6 7-7-10 6z"/></svg>Telegram</a>
 <a href="https://github.com/envy777-d"><svg viewBox="0 0 24 24"><path d="M9 21v-3q0-1 .7-1.7C5 16 3 14 3 10q0-2 1.5-3.6Q4 5 4.5 2.8 6 2.5 9 4q3-.8 6 0 3-1.5 4.5-1.2.5 2.2 0 3.6Q21 8 21 10c0 4-2 6-6.7 6.3Q15 17 15 18v3M9 19c-5 1-4-3-7-3"/></svg>GitHub</a>
 </nav>
 </section>
@@ -87,7 +146,26 @@ footer{font-size:10px;letter-spacing:.5px}
 </figcaption>
 </figure>
 </main>
-<footer><span>© envy777-d</span><a href="https://github.com/envy777-d/my-first-site/blob/main/index.html">HTML + CSS + JS <svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg></a></footer>
+<section class="panel" id="interests">
+<h2>Мои интересы</h2>
+<div class="cards">
+<details><summary><svg viewBox="0 0 32 32"><path d="m10 8-8 8 8 8m12-16 8 8-8 8M19 4l-6 24"/></svg>Программирование</summary>
+<p>Мне нравится превращать идеи в интерактивные страницы. Этот сайт я собрал на HTML, CSS и JavaScript.</p></details>
+<details><summary><svg viewBox="0 0 32 32"><path d="M11 7h10q6 0 7 6l2 10q0 6-5 3l-5-5h-8l-5 5q-5 3-5-3l2-10q1-6 7-6ZM8 14h6m-3-3v6m10-1h.5m2.5-4h.5"/></svg>Игры</summary>
+<p>Люблю игры, где всё решает реакция. Поэтому внизу страницы есть маленькое испытание на скорость.</p></details>
+<details><summary><svg viewBox="0 0 32 32"><path d="m16 2 13 8v13l-13 7-13-7V10Zm0 28V16L3 10m13 6 13-6M10 6l13 7v13"/></svg>Цифровое искусство</summary>
+<p>Экспериментирую со светом и объёмом. Фигура наверху состоит из тысяч точек, которые браузер рисует заново в каждом кадре.</p></details>
+</div>
+</section>
+<section class="panel game" id="clicker">
+<div><div class="label">Мини-игра</div>
+<h2>Кликер</h2>
+<p>Сколько раз успеешь нажать за 10 секунд? Первый клик запускает таймер.</p>
+<div class="stats"><span>Клики<b id="score">0</b></span><span>Секунды<b id="timer">10.0</b></span><span>Рекорд<b id="best">0</b></span></div>
+<div id="result" role="status">Нажми, чтобы начать</div></div>
+<button id="hit"><svg viewBox="0 0 32 32"><path d="M19 2 5 19h10l-2 11 14-18H17Z"/></svg><span id="action">СТАРТ</span></button>
+</section>
+<footer><span>© envy777</span><a href="https://github.com/envy777-d/my-first-site/blob/main/index.html">HTML + CSS + JS <svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg></a></footer>
 </div>
 <script>
 const canvas = document.querySelector('canvas');
@@ -134,9 +212,9 @@ function draw(){
   ctx.clearRect(0,0,w,w);
   ctx.globalCompositeOperation = 'lighter';
   const gradient = ctx.createLinearGradient(.24*w,.22*w,.75*w,.81*w);
-  gradient.addColorStop(0,'#56ffd0');
-  gradient.addColorStop(.48,'#16c5f9');
-  gradient.addColorStop(1,'#7754ff');
+  gradient.addColorStop(0,'#39ffff');
+  gradient.addColorStop(.48,'#7444ff');
+  gradient.addColorStop(1,'#ff36cb');
   ctx.fillStyle = gradient;
   for(const [x,y,z] of points){
     const b = y*c-z*s, depth = y*s+z*c;
@@ -180,6 +258,44 @@ build();
 resize();
 new ResizeObserver(resize).observe(canvas);
 playback();
+
+const byId = id => document.getElementById(id);
+const hit = byId('hit');
+let score = 0, best = 0, deadline = 0, tick, readyAt = 0;
+try { best = Number(localStorage.getItem('envy777.best')) || 0; } catch {}
+byId('best').textContent = best;
+
+function updateClock(){
+  const remaining = Math.max(0, deadline - performance.now());
+  byId('timer').textContent = (Math.ceil(remaining/100)/10).toFixed(1);
+  if(remaining > 0) return;
+  clearInterval(tick);
+  deadline = 0;
+  readyAt = performance.now()+600;
+  const record = score > best;
+  if(record){
+    best = score;
+    byId('best').textContent = best;
+    try { localStorage.setItem('envy777.best', String(best)); } catch {}
+  }
+  byId('result').textContent = (record ? 'Новый рекорд! ' : 'Раунд окончен. ') + 'Кликов — ' + score;
+  byId('action').textContent = 'ЕЩЁ РАЗ';
+}
+hit.onkeydown = e => { if(e.repeat) e.preventDefault(); };
+hit.onclick = ()=>{
+  const now = performance.now();
+  if(now < readyAt) return;
+  if(deadline && now >= deadline){ updateClock(); return; }
+  if(!deadline){
+    score = 0;
+    deadline = now + 10000;
+    byId('result').textContent = 'Время пошло!';
+    byId('action').textContent = 'КЛИК!';
+    tick = setInterval(updateClock, 50);
+    updateClock();
+  }
+  byId('score').textContent = ++score;
+};
 </script>
 </body>
 </html>
